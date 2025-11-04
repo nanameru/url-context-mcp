@@ -4,6 +4,10 @@ The URL-Context-MCP MCP Server provides a tool to analyze and summarize the cont
 
 Now also supports optional grounding with Google Search alongside URL Context. The server is designed to follow prompt-only orchestration: control whether to search or scrape via the instruction text you provide.
 
+<a href="https://glama.ai/mcp/servers/@nanameru/url-context-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@nanameru/url-context-mcp/badge" alt="URL-Context-MCP MCP server" />
+</a>
+
 ## Installation
 
 ### Prerequisites
